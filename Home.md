@@ -128,7 +128,7 @@ Sprint Burndown Charts and Completed Tasks:-
 
 
 ### Team Working Agreement
-[Team Working Agreement as PDF](https://github.com/pushpak4/OneCare/blob/main/Sprint%202/OneCareTechnicalPaperDraftdocx.pdf) | 
+[Team Working Agreement as PDF](https://github.com/pushpak4/Onecare/blob/main/ProjectDocuments/Team%20Working%20Agreement.pdf) | 
 [Download Team Working Agreement as Word Document](https://github.com/pushpak4/OneCare/blob/main/ProjectDocuments/Team%20Working%20Agreement.docx)
 
 ### Figma Design
@@ -140,7 +140,7 @@ Sprint Burndown Charts and Completed Tasks:-
 _Sprint 1_
 [View Acceptance Criteria  as PDF](https://github.com/pushpak4/OneCare/blob/main/Sprint%201/Acceptance%20criteria.pdf) | [Download Acceptance Criteria  as Excel Workbook](https://github.com/pushpak4/OneCare/blob/main/Sprint%201/Acceptance_crieria.xlsx)<br>
  _Sprint 2_
-[View Acceptance Criteria  as PDF](https://github.com/pushpak4/OneCare/blob/main/Sprint%202/Acceptance%20criteria.pdf) | [Download Acceptance Criteria  as Excel Workbook](https://github.com/pushpak4/OneCare/blob/main/Sprint%202/AcceptanceCriteria.xlsx)<br>
+[View Acceptance Criteria  as PDF](https://github.com/pushpak4/Onecare/blob/main/Sprint%202/AcceptanceCriteria.pdf) | [Download Acceptance Criteria  as Excel Workbook](https://github.com/pushpak4/OneCare/blob/main/Sprint%202/AcceptanceCriteria.xlsx)<br>
 _Sprint 3_
 [View Acceptance Criteria  as PDF](https://github.com/pushpak4/OneCare/blob/main/Sprint%203/AcceptanceCriteria.pdf) | [Download Acceptance Criteria  as Excel Workbook](https://github.com/pushpak4/OneCare/blob/main/Sprint%203/AcceptanceCriteria.xlsx)
 
