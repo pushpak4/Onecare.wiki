@@ -8,7 +8,7 @@
 
 
 ## Project Source Code on following github repo:
-(https://github.com/pushpak4/Onecare-code/tree/main)
+https://github.com/pushpak4/Onecare-code/tree/main
 ***
 ##  Project Overview:
 The "OneCare" mobile application is a comprehensive healthcare management platform designed to streamline various healthcare services, including appointment scheduling, medication management, health tracking, stress management tools, and predictive medicine capabilities. The primary objective of the application is to empower users to take control of their health and well-being, offering a convenient and personalized experience.
